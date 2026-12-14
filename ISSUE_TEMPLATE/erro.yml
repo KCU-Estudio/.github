@@ -1,0 +1,32 @@
+name: "🐞 Erro"
+description: Algo no KCU Estúdio não funciona como devia.
+labels: ["erro"]
+body:
+  - type: markdown
+    attributes:
+      value: "Não incluas dados pessoais, keys nem capturas com informação tua."
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do Estúdio
+      placeholder: "1.9.6"
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: O que fizeste
+      description: Os passos, pela ordem, até o erro aparecer.
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que esperavas e o que aconteceu
+    validations:
+      required: true
+  - type: input
+    id: sistema
+    attributes:
+      label: Windows e placa gráfica
+      placeholder: "Windows 11, RTX 3060"
