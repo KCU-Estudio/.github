@@ -1,0 +1,17 @@
+name: "💡 Ideia"
+description: Uma melhoria ou função nova para o KCU Estúdio.
+labels: ["ideia"]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: Que problema resolve
+      description: O que estás a tentar fazer e onde ficas preso hoje.
+    validations:
+      required: true
+  - type: textarea
+    id: proposta
+    attributes:
+      label: O que propões
+    validations:
+      required: true
