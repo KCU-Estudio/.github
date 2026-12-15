@@ -16,12 +16,10 @@ Para quem faz vídeos para o YouTube, o TikTok ou o Instagram e quer fazê-los n
 
 | Estúdio | Para quê |
 |---|---|
-| ✂️ **Editor** | Linha do tempo dentro do Estúdio: cortes, cor, legendas animadas e títulos. Vem em todos os planos. |
-| 🌑 **Dark** | Filmes longos, da ideia ao envio, por etapas. |
-| 🔁 **Copy & Paste** | Refazer vídeos que já resultaram, com a tua marca. |
+| ✂️ **Editor** | Montas o vídeo na linha do tempo: cortes, cor, legendas animadas e títulos. Inclui o Realizador, que planeia um vídeo cena a cena, e os Cortes. Vem em todos os planos. |
+| 🌑 **Dark** | Filmes longos, da ideia ao envio, por etapas que aprovas uma a uma. |
+| 🔁 **Copy & Paste** | Colas o link de uma página, escolhes os vídeos e recebes os shorts com título e descrição novos. |
 | 🙋 **Pessoal** | Tu gravas e o Estúdio edita com o teu molde. |
-| 📱 **Shorts** | Vídeos verticais curtos. |
-| 🎞️ **Cortes** | Um vídeo teu passa a vários vídeos curtos. |
 
 E ainda:
 
@@ -33,13 +31,23 @@ E ainda:
 
 1. **Instala.** Descarrega o [instalador para Windows 10 ou 11](https://github.com/KCUuLAB/kcu-studio/releases/tag/instalador-1.0-beta).
 2. **Abre.** Mete a key da tua compra. Os planos estão na [página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/#precos).
-3. **Faz o primeiro vídeo.** Escolhe um estúdio e segue os passos no ecrã.
+3. **Faz o primeiro vídeo.** O Início mostra «O teu primeiro vídeo» com os três passos do estúdio por onde começas.
 
 ## Onde pedir ajuda
 
 - 💬 [Discord do KCU Estúdio](https://discord.gg/PB48nVT9Ze): dúvidas e ajuda privada por ticket.
 - 🐞 Encontraste um erro? Abre uma [issue](https://github.com/KCUuLAB/kcu-studio/issues/new/choose).
 - 📸 As novidades saem primeiro no Instagram [@kcuu.lab](https://www.instagram.com/kcuu.lab/) e nos vídeos do [KCU Lab](https://www.youtube.com/@KCUuLab).
+
+## Repositórios
+
+- [kcu-studio](https://github.com/KCUuLAB/kcu-studio): a apresentação completa e o instalador.
+- [kcu-estudio-comunidade](https://github.com/KCUuLAB/kcu-estudio-comunidade): cria estilos de vídeo para o Estúdio, com o teu nome nos créditos.
+
+## A família KCU
+
+- [KCU Lab](https://github.com/KCUuLAB): as ferramentas grátis e o material dos vídeos.
+- [KCU Services](https://github.com/KCUServices): os outros produtos.
 
 ## Estado do código
 
