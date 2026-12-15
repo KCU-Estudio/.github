@@ -2,7 +2,7 @@
 
 <p align="center"><b>O estúdio de vídeo com IA que corre no teu PC.</b></p>
 
-<p align="center"><a href="https://lab.gguerreiro232.com/estudio/">🌐 Página do KCU Estúdio</a> · <a href="https://lab.gguerreiro232.com/estudio/#precos">🛒 Ver os planos</a> · <a href="https://github.com/KCUuLAB/kcu-studio/releases/tag/instalador-1.0-beta">⬇️ Instalador (beta)</a> · <a href="https://discord.gg/PB48nVT9Ze">💬 Discord</a></p>
+<p align="center"><a href="https://lab.gguerreiro232.com/estudio/">🌐 Página do KCU Estúdio</a> · <a href="https://lab.gguerreiro232.com/estudio/#precos">🛒 Ver os planos</a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/tag/instalador-1.0-beta">⬇️ Instalador (beta)</a> · <a href="https://discord.gg/PB48nVT9Ze">💬 Discord</a></p>
 
 ## O que é
 
@@ -29,20 +29,20 @@ E ainda:
 
 ## Começar em 3 passos
 
-1. **Instala.** Descarrega o [instalador para Windows 10 ou 11](https://github.com/KCUuLAB/kcu-studio/releases/tag/instalador-1.0-beta).
+1. **Instala.** Descarrega o [instalador para Windows 10 ou 11](https://github.com/KCU-Estudio/kcu-studio/releases/tag/instalador-1.0-beta).
 2. **Abre.** Mete a key da tua compra. Os planos estão na [página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/#precos).
 3. **Faz o primeiro vídeo.** O Início mostra «O teu primeiro vídeo» com os três passos do estúdio por onde começas.
 
 ## Onde pedir ajuda
 
 - 💬 [Discord do KCU Estúdio](https://discord.gg/PB48nVT9Ze): dúvidas e ajuda privada por ticket.
-- 🐞 Encontraste um erro? Abre uma [issue](https://github.com/KCUuLAB/kcu-studio/issues/new/choose).
+- 🐞 Encontraste um erro? Abre uma [issue](https://github.com/KCU-Estudio/kcu-studio/issues/new/choose).
 - 📸 As novidades saem primeiro no Instagram [@kcuu.lab](https://www.instagram.com/kcuu.lab/) e nos vídeos do [KCU Lab](https://www.youtube.com/@KCUuLab).
 
 ## Repositórios
 
-- [kcu-studio](https://github.com/KCUuLAB/kcu-studio): a apresentação completa e o instalador.
-- [kcu-estudio-comunidade](https://github.com/KCUuLAB/kcu-estudio-comunidade): cria estilos de vídeo para o Estúdio, com o teu nome nos créditos.
+- [kcu-studio](https://github.com/KCU-Estudio/kcu-studio): a apresentação completa e o instalador.
+- [kcu-estudio-comunidade](https://github.com/KCU-Estudio/kcu-estudio-comunidade): cria estilos de vídeo para o Estúdio, com o teu nome nos créditos.
 
 ## A família KCU
 
