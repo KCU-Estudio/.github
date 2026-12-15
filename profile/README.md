@@ -1,56 +1,122 @@
-<h1 align="center">KCU Estúdio</h1>
+<div align="center"><a name="readme-top"></a>
 
-<p align="center"><b>O estúdio de vídeo com IA que corre no teu PC.</b></p>
+<img src="banner.png" alt="KCU Estúdio: o estúdio de vídeo com IA que corre no teu PC" width="100%">
 
-<p align="center"><a href="https://lab.gguerreiro232.com/estudio/">🌐 Página do KCU Estúdio</a> · <a href="https://lab.gguerreiro232.com/estudio/#precos">🛒 Ver os planos</a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/tag/instalador-1.0-beta">⬇️ Instalador (beta)</a> · <a href="https://discord.gg/PB48nVT9Ze">💬 Discord</a></p>
+<h3>Da ideia ao vídeo pronto a publicar, sem saíres do teu computador.</h3>
 
-## O que é
+<a href="https://lab.gguerreiro232.com/estudio/"><b>🌐 Página do KCU Estúdio</b></a> · <a href="https://lab.gguerreiro232.com/estudio/#precos"><b>🛒 Ver os planos</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/tag/instalador-1.0-beta"><b>⬇️ Instalador (beta)</b></a> · <a href="https://discord.gg/PB48nVT9Ze"><b>💬 Discord</b></a>
 
-Uma aplicação para Windows que leva um vídeo da ideia ao ficheiro pronto a publicar, sem saíres para dez ferramentas diferentes. Versão no ar: **1.9.6**, em beta.
+[![][versao]](https://github.com/KCU-Estudio/kcu-studio) [![][windows]](https://github.com/KCU-Estudio/kcu-studio/releases/tag/instalador-1.0-beta) [![][discord]](https://discord.gg/PB48nVT9Ze) [![][youtube]](https://www.youtube.com/@KCUuLab) [![][instagram]](https://www.instagram.com/kcuu.lab/)
 
-## Para quem é
+</div>
 
-Para quem faz vídeos para o YouTube, o TikTok ou o Instagram e quer fazê-los no seu próprio computador: canais sem rosto, canais com a tua cara e quem refaz formatos que já resultam.
+<p align="center">
+  <a href="https://github.com/KCU-Estudio/kcu-studio"><img alt="O Editor do KCU Estúdio, com a linha do tempo" src="img/editor.webp" width="100%"></a>
+</p>
 
-## O que faz
+<p align="center"><b>✂️ Editor</b> · Montas o vídeo na linha do tempo: cortes, cor, legendas animadas e títulos.<br/>Inclui o <b>Realizador</b>, que planeia um vídeo cena a cena, e os <b>Cortes</b>. Vem em todos os planos.</p>
 
-| Estúdio | Para quê |
-|---|---|
-| ✂️ **Editor** | Montas o vídeo na linha do tempo: cortes, cor, legendas animadas e títulos. Inclui o Realizador, que planeia um vídeo cena a cena, e os Cortes. Vem em todos os planos. |
-| 🌑 **Dark** | Filmes longos, da ideia ao envio, por etapas que aprovas uma a uma. |
-| 🔁 **Copy & Paste** | Colas o link de uma página, escolhes os vídeos e recebes os shorts com título e descrição novos. |
-| 🙋 **Pessoal** | Tu gravas e o Estúdio edita com o teu molde. |
+---
 
-E ainda:
+<h3 align="center">🚀 Começar em 3 passos</h3>
 
-- **Legendas e voz feitas no teu PC**, sem custo por uso.
-- **Assistente** que trabalha contigo e usa a tua própria conta de IA.
-- **Ecrã «Trabalho»** *(a chegar)*: vês em que etapa está cada vídeo de cada canal.
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <h4>1 · Instala</h4>
+      Descarrega o <a href="https://github.com/KCU-Estudio/kcu-studio/releases/tag/instalador-1.0-beta">instalador</a> para Windows 10 ou 11.
+    </td>
+    <td width="33%" valign="top" align="center">
+      <h4>2 · Abre</h4>
+      Mete a key da tua compra. Os planos estão na <a href="https://lab.gguerreiro232.com/estudio/#precos">página do Estúdio</a>.
+    </td>
+    <td width="33%" valign="top" align="center">
+      <h4>3 · Faz o primeiro vídeo</h4>
+      O Início mostra «O teu primeiro vídeo», com os três passos do estúdio por onde começas.
+    </td>
+  </tr>
+</table>
 
-## Começar em 3 passos
+---
 
-1. **Instala.** Descarrega o [instalador para Windows 10 ou 11](https://github.com/KCU-Estudio/kcu-studio/releases/tag/instalador-1.0-beta).
-2. **Abre.** Mete a key da tua compra. Os planos estão na [página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/#precos).
-3. **Faz o primeiro vídeo.** O Início mostra «O teu primeiro vídeo» com os três passos do estúdio por onde começas.
+<h3 align="center">🎬 Os estúdios</h3>
 
-## Onde pedir ajuda
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <img alt="Estúdio Pessoal" src="img/pessoal.webp" width="100%">
+      <h4>🙋 Pessoal</h4>
+      Tu gravas e o Estúdio edita com o teu molde: corta as pausas e põe as legendas.
+    </td>
+    <td width="33%" valign="top">
+      <img alt="Estúdio Copy &amp; Paste" src="img/copy-paste.webp" width="100%">
+      <h4>🔁 Copy &amp; Paste</h4>
+      Colas o link de uma página, escolhes os vídeos e recebes os shorts com título e descrição novos.
+    </td>
+    <td width="33%" valign="top">
+      <img alt="Estúdio Dark" src="img/dark.webp" width="100%">
+      <h4>🌑 Dark</h4>
+      Filmes longos, da ideia ao envio, por etapas que aprovas uma a uma.
+    </td>
+  </tr>
+</table>
 
-- 💬 [Discord do KCU Estúdio](https://discord.gg/PB48nVT9Ze): dúvidas e ajuda privada por ticket.
-- 🐞 Encontraste um erro? Abre uma [issue](https://github.com/KCU-Estudio/kcu-studio/issues/new/choose).
-- 📸 As novidades saem primeiro no Instagram [@kcuu.lab](https://www.instagram.com/kcuu.lab/) e nos vídeos do [KCU Lab](https://www.youtube.com/@KCUuLab).
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <h4>🗣️ Legendas e voz no teu PC</h4>
+      Feitas no teu computador, sem custo por uso.
+    </td>
+    <td width="33%" valign="top" align="center">
+      <h4>🤖 Assistente</h4>
+      Trabalha contigo e usa a tua própria conta de IA.
+    </td>
+    <td width="33%" valign="top" align="center">
+      <h4>🧭 Ecrã «Trabalho»</h4>
+      <i>A chegar:</i> em que etapa está cada vídeo de cada canal.
+    </td>
+  </tr>
+</table>
 
-## Repositórios
+---
 
-- [kcu-studio](https://github.com/KCU-Estudio/kcu-studio): a apresentação completa e o instalador.
-- [kcu-estudio-comunidade](https://github.com/KCU-Estudio/kcu-estudio-comunidade): cria estilos de vídeo para o Estúdio, com o teu nome nos créditos.
+<h3 align="center">📦 Repositórios</h3>
 
-## A família KCU
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/KCU-Estudio/kcu-studio"><img alt="kcu-studio" src="img/cartao-kcu-studio.webp" width="100%"></a>
+      <h4><a href="https://github.com/KCU-Estudio/kcu-studio">kcu-studio</a></h4>
+      A apresentação completa do Estúdio, com as novidades de cada versão e o instalador.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/KCU-Estudio/kcu-estudio-comunidade"><img alt="kcu-estudio-comunidade" src="img/cartao-comunidade.webp" width="100%"></a>
+      <h4><a href="https://github.com/KCU-Estudio/kcu-estudio-comunidade">kcu-estudio-comunidade</a></h4>
+      Cria estilos de vídeo para o Estúdio. Os que entram ficam com o teu nome nos créditos.
+    </td>
+  </tr>
+</table>
 
-- [KCU Lab](https://github.com/KCUuLAB): as ferramentas grátis e o material dos vídeos.
-- [KCU Services](https://github.com/KCUServices): os outros produtos.
+<p align="center"><sub>O código do núcleo vai ficar disponível aqui. Está em preparação.</sub></p>
 
-## Estado do código
+---
 
-O código do núcleo vai ficar disponível aqui. Está em preparação.
+<h3 align="center">💬 Ajuda e comunidade</h3>
 
-<sub>O nome KCU, os logótipos e as imagens são do KCU Lab, com todos os direitos reservados.</sub>
+<p align="center">
+  <a href="https://discord.gg/PB48nVT9Ze">💬 Discord: dúvidas e ajuda por ticket</a> ·
+  <a href="https://github.com/KCU-Estudio/kcu-studio/issues/new/choose">🐞 Reportar um erro</a> ·
+  <a href="https://www.instagram.com/kcuu.lab/">📸 Novidades no Instagram</a> ·
+  <a href="https://www.youtube.com/@KCUuLab">▶️ Vídeos do KCU Lab</a>
+</p>
+
+<p align="center"><sub>
+A família KCU: as ferramentas grátis estão no <a href="https://github.com/KCUuLAB">KCU Lab</a> e os outros produtos na <a href="https://github.com/KCUServices">KCU Services</a>.<br/>
+O nome KCU, os logótipos e as imagens são do KCU Lab, com todos os direitos reservados (<a href="https://github.com/KCU-Estudio/.github/blob/main/MARCA.md">marca e imagens</a>).
+</sub></p>
+
+[versao]: https://img.shields.io/badge/versão-1.9.6_beta-E2B04A?style=flat-square&labelColor=black
+[windows]: https://img.shields.io/badge/Windows-10_e_11-E2B04A?style=flat-square&labelColor=black
+[discord]: https://img.shields.io/badge/Discord-comunidade-5865F2?style=flat-square&labelColor=black&logo=discord&logoColor=white
+[youtube]: https://img.shields.io/badge/YouTube-KCU_Lab-FF0000?style=flat-square&labelColor=black&logo=youtube&logoColor=white
+[instagram]: https://img.shields.io/badge/Instagram-kcuu.lab-E4405F?style=flat-square&labelColor=black&logo=instagram&logoColor=white
