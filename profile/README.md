@@ -1,62 +1,64 @@
 <div align="center"><a name="readme-top"></a>
 
-<img src="banner.png" alt="KCU Estúdio: o estúdio de vídeo com IA que corre no teu PC" width="100%">
+<img src="banner-en.png" alt="KCU Estúdio: the AI video studio that runs on your PC" width="100%">
 
-<h3>Da ideia ao vídeo pronto a publicar, sem saíres do teu computador.</h3>
+<p align="center"><b>English</b> · <a href=\"https://github.com/KCU-Estudio/.github/blob/main/profile/README.pt-PT.md\">Português (Portugal)</a></p>
 
-<a href="https://lab.gguerreiro232.com/estudio/"><b>🌐 Página do KCU Estúdio</b></a> · <a href="https://lab.gguerreiro232.com/estudio/#precos"><b>🛒 Ver os planos</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>⬇️ Instalador</b></a> · <a href="https://discord.gg/PB48nVT9Ze"><b>💬 Discord</b></a>
+<h3>From the idea to a video ready to publish, without leaving your computer.</h3>
+
+<a href="https://lab.gguerreiro232.com/estudio/"><b>🌐 KCU Estúdio page</b></a> · <a href="https://lab.gguerreiro232.com/estudio/#precos"><b>🛒 See the plans</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>⬇️ Installer</b></a> · <a href="https://discord.gg/PB48nVT9Ze"><b>💬 Discord</b></a>
 
 [![][versao]](https://github.com/KCU-Estudio/kcu-studio) [![][windows]](https://github.com/KCU-Estudio/kcu-studio/releases/latest) [![][discord]](https://discord.gg/PB48nVT9Ze) [![][youtube]](https://www.youtube.com/@KCUuLab) [![][instagram]](https://www.instagram.com/kcuu.lab/)
 
 </div>
 
 <p align="center">
-  <a href="https://github.com/KCU-Estudio/kcu-studio"><img alt="O Editor do KCU Estúdio, com a linha do tempo" src="img/editor.webp" width="100%"></a>
+  <a href="https://github.com/KCU-Estudio/kcu-studio"><img alt="The KCU Estúdio Editor, with the timeline" src="img/editor.webp" width="100%"></a>
 </p>
 
-<p align="center"><b>✂️ Editor</b> · Montas o vídeo na linha do tempo: cortes, cor, legendas animadas e títulos.<br/>Inclui o <b>Realizador</b>, que planeia um vídeo cena a cena, e os <b>Cortes</b>. Vem em todos os planos, sem limite de horas.</p>
+<p align="center"><b>✂️ Editor</b> · You put the video together on the timeline: cuts, colour, animated captions and titles.<br/>It includes the <b>Director (Realizador)</b>, which plans a video scene by scene, and the <b>Cuts (Cortes)</b>. It comes in every plan, with no limit on hours.</p>
 
 ---
 
-<h3 align="center">🚀 Começar em 3 passos</h3>
+<h3 align="center">🚀 Get started in 3 steps</h3>
 
 <table>
   <tr>
     <td width="33%" valign="top" align="center">
-      <h4>1 · Instala</h4>
-      Descarrega o <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest">instalador</a> para Windows 10 ou 11.
+      <h4>1 · Install</h4>
+      Download the <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest">installer</a> for Windows 10 or 11.
     </td>
     <td width="33%" valign="top" align="center">
-      <h4>2 · Abre</h4>
-      Sem key ficas com o plano Grátis, sem prazo. Se compraste, mete a key. Os planos estão na <a href="https://lab.gguerreiro232.com/estudio/#precos">página do Estúdio</a>.
+      <h4>2 · Open</h4>
+      With no key you get the Free (Grátis) plan, with no time limit. If you bought one, enter the key. The plans are on the <a href="https://lab.gguerreiro232.com/estudio/#precos">Studio page</a>.
     </td>
     <td width="33%" valign="top" align="center">
-      <h4>3 · Faz o primeiro vídeo</h4>
-      Dizes que vídeos queres fazer e entras logo no estúdio certo, com os três passos do primeiro vídeo.
+      <h4>3 · Make your first video</h4>
+      You say what videos you want to make and go straight into the right studio, with the three steps of the first video.
     </td>
   </tr>
 </table>
 
 ---
 
-<h3 align="center">🎬 Os estúdios</h3>
+<h3 align="center">🎬 The studios</h3>
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <img alt="Estúdio Pessoal" src="img/pessoal.webp" width="100%">
-      <h4>🙋 Pessoal</h4>
-      Tu gravas e o Estúdio edita com o teu molde: corta as pausas e põe as legendas.
+      <img alt="Personal studio" src="img/pessoal.webp" width="100%">
+      <h4>🙋 Personal (Pessoal)</h4>
+      You record and the Studio edits with your template: it cuts the pauses and adds the captions.
     </td>
     <td width="33%" valign="top">
-      <img alt="Estúdio Copy &amp; Paste" src="img/copy-paste.webp" width="100%">
+      <img alt="Copy &amp; Paste studio" src="img/copy-paste.webp" width="100%">
       <h4>🔁 Copy &amp; Paste</h4>
-      Colas o link de uma página, escolhes os vídeos e recebes os shorts com título e descrição novos.
+      You paste the link of a page, choose the videos and get shorts with a new title and description.
     </td>
     <td width="33%" valign="top">
-      <img alt="Estúdio Dark" src="img/dark.webp" width="100%">
+      <img alt="Dark studio" src="img/dark.webp" width="100%">
       <h4>🌑 Dark</h4>
-      Filmes longos, da ideia ao envio, por etapas que aprovas uma a uma.
+      Long films, from the idea to sending, in steps that you approve one by one.
     </td>
   </tr>
 </table>
@@ -64,71 +66,71 @@
 <table>
   <tr>
     <td width="33%" valign="top" align="center">
-      <h4>🗣️ Legendas no teu PC</h4>
-      Feitas no teu computador, sem custo por uso. Há também vozes que correm só no PC.
+      <h4>🗣️ Captions on your PC</h4>
+      Made on your computer, with no per-use cost. There are also voices that run only on the PC.
     </td>
     <td width="33%" valign="top" align="center">
-      <h4>🤖 Assistente</h4>
-      Trabalha contigo e usa a tua própria conta de IA.
+      <h4>🤖 Assistant</h4>
+      It works with you and uses your own AI account.
     </td>
     <td width="33%" valign="top" align="center">
-      <h4>🧭 Ecrã «Trabalho»</h4>
-      Em que etapa está cada vídeo de cada canal, e quem está à tua espera.
+      <h4>🧭 «Trabalho» (Work) screen</h4>
+      Which step each video of each channel is on, and who is waiting for you.
     </td>
   </tr>
 </table>
 
 ---
 
-<h3 align="center">💛 Três planos</h3>
+<h3 align="center">💛 Three plans</h3>
 
-| Plano | O que abre |
+| Plan | What it opens |
 |---|---|
-| **Grátis** | O Editor, o Pessoal e os Cortes (até 3 por vídeo). Sem key, sem cartão e sem prazo. |
-| **Criador** | Mais Cortes sem limite, vozes avançadas, legendas noutras línguas, publicação agendada e o «Trabalho». |
-| **Completo** | Tudo: também o Dark, o Copy & Paste e todas as músicas, sons, capas, transições e estilos. |
+| **Free** | The Editor, Personal and Cuts (up to 3 per video). No key, no card and no time limit. |
+| **Creator (Criador)** | Unlimited Cuts as well, advanced voices, captions in other languages, scheduled publishing and «Trabalho» (Work). |
+| **Complete (Completo)** | Everything: also Dark, Copy & Paste and all the music, sounds, covers, transitions and styles. |
 
-<p align="center">Para experimentares o Completo tens <b>12 horas de uso grátis</b>: pede a key <a href="https://whop.com/kcu-estudio-8e1c/">na loja</a>.</p>
+<p align="center">To try Complete you get <b>12 hours of free use</b>: ask for the key <a href="https://whop.com/kcu-estudio-8e1c/">in the shop</a>.</p>
 
 ---
 
-<h3 align="center">📦 Repositórios</h3>
+<h3 align="center">📦 Repositories</h3>
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/KCU-Estudio/kcu-studio"><img alt="kcu-studio" src="img/cartao-kcu-studio.webp" width="100%"></a>
       <h4><a href="https://github.com/KCU-Estudio/kcu-studio">kcu-studio</a></h4>
-      A apresentação completa do Estúdio, com as novidades de cada versão e o instalador.
+      The full presentation of the Studio, with the news of each version and the installer.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/KCU-Estudio/kcu-estudio-comunidade"><img alt="kcu-estudio-comunidade" src="img/cartao-comunidade.webp" width="100%"></a>
       <h4><a href="https://github.com/KCU-Estudio/kcu-estudio-comunidade">kcu-estudio-comunidade</a></h4>
-      Cria estilos de vídeo para o Estúdio. Os que entram ficam com o teu nome nos créditos.
+      Create video styles for the Studio. The ones that go in carry your name in the credits.
     </td>
   </tr>
 </table>
 
-<p align="center"><sub>O código do núcleo vai ficar disponível aqui. Está em preparação.</sub></p>
+<p align="center"><sub>The core code will be available here. It is in preparation.</sub></p>
 
 ---
 
-<h3 align="center">💬 Ajuda e comunidade</h3>
+<h3 align="center">💬 Help and community</h3>
 
 <p align="center">
-  <a href="https://discord.gg/PB48nVT9Ze">💬 Discord: dúvidas e ajuda por ticket</a> ·
-  <a href="https://github.com/KCU-Estudio/kcu-studio/issues/new/choose">🐞 Reportar um erro</a> ·
-  <a href="https://www.instagram.com/kcuu.lab/">📸 Novidades no Instagram</a> ·
-  <a href="https://www.youtube.com/@KCUuLab">▶️ Vídeos do KCU Lab</a>
+  <a href="https://discord.gg/PB48nVT9Ze">💬 Discord: questions and help by ticket</a> ·
+  <a href="https://github.com/KCU-Estudio/kcu-studio/issues/new/choose">🐞 Report a bug</a> ·
+  <a href="https://www.instagram.com/kcuu.lab/">📸 News on Instagram</a> ·
+  <a href="https://www.youtube.com/@KCUuLab">▶️ KCU Lab videos</a>
 </p>
 
 <p align="center"><sub>
-A família KCU: as ferramentas grátis estão no <a href="https://github.com/KCUuLAB">KCU Lab</a> e os outros produtos na <a href="https://github.com/KCUServices">KCU Services</a>.<br/>
-O nome KCU, os logótipos e as imagens são do KCU Lab, com todos os direitos reservados (<a href="https://github.com/KCU-Estudio/.github/blob/main/MARCA.md">marca e imagens</a>).
+The KCU family: the free tools are at <a href="https://github.com/KCUuLAB">KCU Lab</a> and the other products at <a href="https://github.com/KCUServices">KCU Services</a>.<br/>
+The KCU name, the logos and the images belong to KCU Lab, all rights reserved (<a href="https://github.com/KCU-Estudio/.github/blob/main/MARCA.md">brand and images</a>).
 </sub></p>
 
-[versao]: https://img.shields.io/badge/versão-1.9.9_beta-E2B04A?style=flat-square&labelColor=black
+[versao]: https://img.shields.io/badge/version-1.9.9_beta-E2B04A?style=flat-square&labelColor=black
 [windows]: https://img.shields.io/badge/Windows-10_e_11-E2B04A?style=flat-square&labelColor=black
-[discord]: https://img.shields.io/badge/Discord-comunidade-5865F2?style=flat-square&labelColor=black&logo=discord&logoColor=white
+[discord]: https://img.shields.io/badge/Discord-community-5865F2?style=flat-square&labelColor=black&logo=discord&logoColor=white
 [youtube]: https://img.shields.io/badge/YouTube-KCU_Lab-FF0000?style=flat-square&labelColor=black&logo=youtube&logoColor=white
 [instagram]: https://img.shields.io/badge/Instagram-kcuu.lab-E4405F?style=flat-square&labelColor=black&logo=instagram&logoColor=white
