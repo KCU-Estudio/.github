@@ -2,7 +2,7 @@
 
 <img src="banner.png" alt="KCU Estúdio: o estúdio de vídeo com IA que corre no teu PC" width="100%">
 
-<p align="center"><a href=\"https://github.com/KCU-Estudio/.github/blob/main/profile/README.md\">English</a> · <b>Português (Portugal)</b></p>
+<p align="center"><a href="https://github.com/KCU-Estudio/.github/blob/main/profile/README.md">English</a> · <b>Português (Portugal)</b> · <a href="https://github.com/KCU-Estudio/.github/blob/main/profile/README.pt-BR.md">Português (Brasil)</a> · <a href="https://github.com/KCU-Estudio/.github/blob/main/profile/README.es.md">Español</a> · <a href="https://github.com/KCU-Estudio/.github/blob/main/profile/README.fr.md">Français</a> · <a href="https://github.com/KCU-Estudio/.github/blob/main/profile/README.de.md">Deutsch</a> · <a href="https://github.com/KCU-Estudio/.github/blob/main/profile/README.it.md">Italiano</a></p>
 
 <h3>Da ideia ao vídeo pronto a publicar, sem saíres do teu computador.</h3>
 
