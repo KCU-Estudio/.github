@@ -111,7 +111,7 @@
   </tr>
 </table>
 
-<p align="center"><sub>O código do núcleo vai ficar disponível aqui. Está em preparação.</sub></p>
+<p align="center"><sub>O KCU Estúdio é um aplicativo proprietário. Aqui você encontra a apresentação, o guia, as versões e o instalador. A parte aberta a todos são os estilos de vídeo da comunidade.</sub></p>
 
 ---
 

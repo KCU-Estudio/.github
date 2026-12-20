@@ -111,7 +111,7 @@
   </tr>
 </table>
 
-<p align="center"><sub>Der Code des Kerns wird hier verfügbar sein. Er ist in Vorbereitung.</sub></p>
+<p align="center"><sub>KCU Estúdio ist eine proprietäre Anwendung. Hier findest du Vorstellung, Anleitung, Versionen und Installationsprogramm. Für alle offen sind die Videostile der Community.</sub></p>
 
 ---
 

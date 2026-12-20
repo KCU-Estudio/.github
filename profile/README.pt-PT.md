@@ -30,7 +30,7 @@
     </td>
     <td width="33%" valign="top" align="center">
       <h4>2 · Abre</h4>
-      Sem key ficas com o plano Grátis, sem prazo. Se compraste, mete a key. Os planos estão na <a href="https://lab.gguerreiro232.com/estudio/#precos">página do Estúdio</a>.
+      Sem chave ficas com o plano Grátis, sem prazo. Se compraste, introduz a chave. Os planos estão na <a href="https://lab.gguerreiro232.com/estudio/#precos">página do Estúdio</a>.
     </td>
     <td width="33%" valign="top" align="center">
       <h4>3 · Faz o primeiro vídeo</h4>
@@ -86,11 +86,11 @@
 
 | Plano | O que abre |
 |---|---|
-| **Grátis** | O Editor, o Pessoal e os Cortes (até 3 por vídeo). Sem key, sem cartão e sem prazo. |
+| **Grátis** | O Editor, o Pessoal e os Cortes (até 3 por vídeo). Sem chave, sem cartão e sem prazo. |
 | **Criador** | Mais Cortes sem limite, vozes avançadas, legendas noutras línguas, publicação agendada e o «Trabalho». |
 | **Completo** | Tudo: também o Dark, o Copy & Paste e todas as músicas, sons, capas, transições e estilos. |
 
-<p align="center">Para experimentares o Completo tens <b>12 horas de uso grátis</b>: pede a key <a href="https://whop.com/kcu-estudio-8e1c/">na loja</a>.</p>
+<p align="center">Para experimentares o Completo tens <b>12 horas de uso grátis</b>: pede a chave <a href="https://whop.com/kcu-estudio-8e1c/">na loja</a>.</p>
 
 ---
 
@@ -111,7 +111,7 @@
   </tr>
 </table>
 
-<p align="center"><sub>O código do núcleo vai ficar disponível aqui. Está em preparação.</sub></p>
+<p align="center"><sub>O KCU Estúdio é uma aplicação proprietária. Aqui encontras a apresentação, o guia, as versões e o instalador. A parte aberta a todos são os estilos de vídeo da comunidade.</sub></p>
 
 ---
 
