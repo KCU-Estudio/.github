@@ -64,8 +64,8 @@
 <table>
   <tr>
     <td width="33%" valign="top" align="center">
-      <h4>🗣️ Legendas e voz no teu PC</h4>
-      Feitas no teu computador, sem custo por uso.
+      <h4>🗣️ Legendas no teu PC</h4>
+      Feitas no teu computador, sem custo por uso. Há também vozes que correm só no PC.
     </td>
     <td width="33%" valign="top" align="center">
       <h4>🤖 Assistente</h4>
