@@ -26,7 +26,7 @@
   <tr>
     <td width="33%" valign="top" align="center">
       <h4>1 · Installe</h4>
-      Télécharge l'<a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest">installateur</a> pour Windows 10 ou 11.
+      Télécharge l'<a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest">installateur</a> pour Windows 11.
     </td>
     <td width="33%" valign="top" align="center">
       <h4>2 · Ouvre</h4>
@@ -129,8 +129,8 @@ La famille KCU : les outils gratuits sont chez <a href="https://github.com/KCUuL
 Le nom KCU, les logos et les images appartiennent à KCU Lab, tous droits réservés (<a href="https://github.com/KCU-Estudio/.github/blob/main/MARCA.md">marque et images</a>).
 </sub></p>
 
-[versao]: https://img.shields.io/badge/version-1.9.9_beta-E2B04A?style=flat-square&labelColor=black
-[windows]: https://img.shields.io/badge/Windows-10_and_11-E2B04A?style=flat-square&labelColor=black
+[versao]: https://img.shields.io/badge/version-1.9.10_beta-E2B04A?style=flat-square&labelColor=black
+[windows]: https://img.shields.io/badge/Windows-11-E2B04A?style=flat-square&labelColor=black
 [discord]: https://img.shields.io/badge/Discord-community-5865F2?style=flat-square&labelColor=black&logo=discord&logoColor=white
 [youtube]: https://img.shields.io/badge/YouTube-KCU_Lab-FF0000?style=flat-square&labelColor=black&logo=youtube&logoColor=white
 [instagram]: https://img.shields.io/badge/Instagram-kcuu.lab-E4405F?style=flat-square&labelColor=black&logo=instagram&logoColor=white

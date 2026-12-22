@@ -26,7 +26,7 @@
   <tr>
     <td width="33%" valign="top" align="center">
       <h4>1 · Install</h4>
-      Download the <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest">installer</a> for Windows 10 or 11.
+      Download the <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest">installer</a> for Windows 11.
     </td>
     <td width="33%" valign="top" align="center">
       <h4>2 · Open</h4>
@@ -74,7 +74,7 @@
       It works with you and uses your own AI account.
     </td>
     <td width="33%" valign="top" align="center">
-      <h4>🧭 «Trabalho» (Work) screen</h4>
+      <h4>🧭 Team (Trabalho) screen</h4>
       Which step each video of each channel is on, and who is waiting for you.
     </td>
   </tr>
@@ -86,8 +86,8 @@
 
 | Plan | What it opens |
 |---|---|
-| **Free** | The Editor, Personal and Cuts (up to 3 per video). No key, no card and no time limit. |
-| **Creator (Criador)** | Unlimited Cuts as well, advanced voices, captions in other languages, scheduled publishing and «Trabalho» (Work). |
+| **Free** | The Editor, Personal and Clips (up to 3 per video). No key, no card and no time limit. |
+| **Creator (Criador)** | Unlimited Clips as well, advanced voices, captions in other languages, scheduled publishing and Team (Trabalho). |
 | **Complete (Completo)** | Everything: also Dark, Copy & Paste and all the music, sounds, covers, transitions and styles. |
 
 <p align="center">To try Complete you get <b>12 hours of free use</b>: ask for the key <a href="https://whop.com/kcu-estudio-8e1c/">in the shop</a>.</p>
@@ -129,8 +129,8 @@ The KCU family: the free tools are at <a href="https://github.com/KCUuLAB">KCU L
 The KCU name, the logos and the images belong to KCU Lab, all rights reserved (<a href="https://github.com/KCU-Estudio/.github/blob/main/MARCA.md">brand and images</a>).
 </sub></p>
 
-[versao]: https://img.shields.io/badge/version-1.9.9_beta-E2B04A?style=flat-square&labelColor=black
-[windows]: https://img.shields.io/badge/Windows-10_and_11-E2B04A?style=flat-square&labelColor=black
+[versao]: https://img.shields.io/badge/version-1.9.10_beta-E2B04A?style=flat-square&labelColor=black
+[windows]: https://img.shields.io/badge/Windows-11-E2B04A?style=flat-square&labelColor=black
 [discord]: https://img.shields.io/badge/Discord-community-5865F2?style=flat-square&labelColor=black&logo=discord&logoColor=white
 [youtube]: https://img.shields.io/badge/YouTube-KCU_Lab-FF0000?style=flat-square&labelColor=black&logo=youtube&logoColor=white
 [instagram]: https://img.shields.io/badge/Instagram-kcuu.lab-E4405F?style=flat-square&labelColor=black&logo=instagram&logoColor=white
