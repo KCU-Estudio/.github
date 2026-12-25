@@ -4,6 +4,7 @@
 |---|---|
 | `README.md` | English (principal) |
 | `README.pt-PT.md` | Português de Portugal |
+| `README.<língua>.md` | As outras línguas, em versão curta / the other languages, short version |
 
 - Mantém a mesma ordem, os mesmos títulos e os mesmos blocos de código nas duas versões. Os comandos não se traduzem.
 - Não se traduzem: KCU Estúdio, KCU Lab, KCU Services, os nomes `kcu-*`, Dark, Copy & Paste.

@@ -129,7 +129,7 @@ Die KCU-Familie: Die kostenlosen Werkzeuge gibt es bei <a href="https://github.c
 Der Name KCU, die Logos und die Bilder gehören KCU Lab, alle Rechte vorbehalten (<a href="https://github.com/KCU-Estudio/.github/blob/main/MARCA.md">Marke und Bilder</a>).
 </sub></p>
 
-[versao]: https://img.shields.io/badge/version-1.9.10_beta-E2B04A?style=flat-square&labelColor=black
+[versao]: https://img.shields.io/badge/version-1.9.13_beta-E2B04A?style=flat-square&labelColor=black
 [windows]: https://img.shields.io/badge/Windows-11-E2B04A?style=flat-square&labelColor=black
 [discord]: https://img.shields.io/badge/Discord-community-5865F2?style=flat-square&labelColor=black&logo=discord&logoColor=white
 [youtube]: https://img.shields.io/badge/YouTube-KCU_Lab-FF0000?style=flat-square&labelColor=black&logo=youtube&logoColor=white
