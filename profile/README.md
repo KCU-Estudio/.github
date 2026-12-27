@@ -6,7 +6,7 @@
 
 <h3>From the idea to a video ready to publish, without leaving your computer.</h3>
 
-<a href="https://lab.gguerreiro232.com/estudio/"><b>🌐 KCU Estúdio page</b></a> · <a href="https://lab.gguerreiro232.com/estudio/#precos"><b>🛒 See the plans</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>⬇️ Installer</b></a> · <a href="https://discord.gg/PB48nVT9Ze"><b>💬 Discord</b></a>
+<a href="https://lab.gguerreiro232.com/estudio/"><b>🌐 KCU Estúdio page</b></a> · <a href="https://lab.gguerreiro232.com/estudio/#precos"><b>📋 See the plans</b></a> · <a href="https://github.com/KCU-Estudio/kcu-studio/releases/latest"><b>⬇️ Installer</b></a> · <a href="https://discord.gg/PB48nVT9Ze"><b>💬 Discord</b></a>
 
 [![][versao]](https://github.com/KCU-Estudio/kcu-studio) [![][windows]](https://github.com/KCU-Estudio/kcu-studio/releases/latest) [![][discord]](https://discord.gg/PB48nVT9Ze) [![][youtube]](https://www.youtube.com/@KCUuLab) [![][instagram]](https://www.instagram.com/kcuu.lab/)
 
@@ -30,7 +30,7 @@
     </td>
     <td width="33%" valign="top" align="center">
       <h4>2 · Open</h4>
-      With no key you get the Free (Grátis) plan, with no time limit. If you bought one, enter the key. The plans are on the <a href="https://lab.gguerreiro232.com/estudio/#precos">Studio page</a>.
+      With no key you get the Free (Grátis) plan, with no time limit. If you have a key, enter it. The plans are on the <a href="https://lab.gguerreiro232.com/estudio/#precos">Studio page</a>.
     </td>
     <td width="33%" valign="top" align="center">
       <h4>3 · Make your first video</h4>
@@ -86,11 +86,11 @@
 
 | Plan | What it opens |
 |---|---|
-| **Free** | The Editor, Personal and Clips (up to 3 per video). No key, no card and no time limit. |
+| **Free** | The Editor, Personal and Clips (up to 3 per video). No key, no card and no time limit. With the free key from the shop, also up to 5 long videos a week in Dark. |
 | **Creator (Criador)** | Unlimited Clips as well, advanced voices, captions in other languages, scheduled publishing and Team (Trabalho). |
-| **Complete (Completo)** | Everything: also Dark, Copy & Paste and all the music, sounds, covers, transitions and styles. |
+| **Complete (Completo)** | Everything: also Dark with no weekly limit, Copy & Paste and all the music, sounds, covers, transitions and styles. |
 
-<p align="center">To try Complete you get <b>12 hours of free use</b>: ask for the key <a href="https://whop.com/kcu-estudio-8e1c/">in the shop</a>.</p>
+<p align="center">To try Complete you get <b>12 hours of free use</b>: ask for the key <a href="https://whop.com/kcu-estudio-8e1c/">in the shop</a>. Sales are paused for now.</p>
 
 ---
 
@@ -129,7 +129,7 @@ The KCU family: the free tools are at <a href="https://github.com/KCUuLAB">KCU L
 The KCU name, the logos and the images belong to KCU Lab, all rights reserved (<a href="https://github.com/KCU-Estudio/.github/blob/main/MARCA.md">brand and images</a>).
 </sub></p>
 
-[versao]: https://img.shields.io/badge/version-1.9.13_beta-E2B04A?style=flat-square&labelColor=black
+[versao]: https://img.shields.io/badge/version-1.9.14_beta-E2B04A?style=flat-square&labelColor=black
 [windows]: https://img.shields.io/badge/Windows-11-E2B04A?style=flat-square&labelColor=black
 [discord]: https://img.shields.io/badge/Discord-community-5865F2?style=flat-square&labelColor=black&logo=discord&logoColor=white
 [youtube]: https://img.shields.io/badge/YouTube-KCU_Lab-FF0000?style=flat-square&labelColor=black&logo=youtube&logoColor=white
